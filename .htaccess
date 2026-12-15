@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Перенаправлення www на основний домен. Замініть example.com на свій домен і розкоментуйте:
+# RewriteCond %{HTTP_HOST} ^www\.example\.com$ [NC]
+# RewriteRule ^ https://example.com%{REQUEST_URI} [R=301,L,NE]
